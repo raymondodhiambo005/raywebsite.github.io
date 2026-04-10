@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Body Health - Wellbeing Hub</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f4f7f6; color: #333; line-height: 1.6; }
+
+    header { background: #2c7a7b; color: white; padding: 20px; text-align: center; }
+
+    nav { background: #285e61; display: flex; justify-content: center; gap: 20px; padding: 10px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    .container { padding: 40px; max-width: 1000px; margin: auto; }
+
+    .section {
+      margin-bottom: 40px;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .section img {
+      width: 100%;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+
+    h2 { color: #2c7a7b; margin-bottom: 10px; }
+
+    .btn {
+      margin-top: 15px;
+      background: #2c7a7b;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer { background: #2c7a7b; color: white; text-align: center; padding: 15px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Body Health</h1>
+  <p>Deep insights into exercise and proper nutrition</p>
+</header>
+
+<nav>
+  <a href="websitehomepage.html">Home</a>
+  <a href="websitebodysubpage.html">Body Health</a>
+  <a href="websitementalsubpage.html">Mental Health</a>
+  <a href="websitespiritualsubpage.html">Spiritual Health</a>
+</nav>
+
+<div class="container">
+
+  <!-- PHYSICAL EXERCISE -->
+  <div class="section">
+    <h2>Physical Exercise</h2>
+    <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1" alt="Exercise">
+
+    <p>
+      Physical exercise is one of the most important components of maintaining a healthy body. It involves any bodily activity that enhances or maintains physical fitness, overall health, and wellness. Regular exercise improves cardiovascular health, strengthens muscles, enhances flexibility, and boosts mental health.
+    </p>
+
+    <p>
+      There are different types of exercises including aerobic exercises (like running, cycling, and swimming), strength training (like weightlifting), and flexibility exercises (like yoga and stretching). Each type plays a unique role in improving your body.
+    </p>
+
+    <p>
+      Experts recommend at least 30 minutes of moderate exercise daily. Consistency is more important than intensity, meaning even simple activities like walking can have significant long-term benefits if done regularly.
+    </p>
+
+    <button class="btn" onclick="exerciseTip()">Quick Exercise Tip</button>
+  </div>
+
+  <!-- GOOD DIET -->
+  <div class="section">
+    <h2>Good Diet & Nutrition</h2>
+    <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352" alt="Healthy Food">
+
+    <p>
+      A good diet provides the body with essential nutrients needed for proper functioning. These nutrients include carbohydrates, proteins, fats, vitamins, and minerals. Eating a balanced diet helps maintain energy levels, supports immune function, and reduces the risk of chronic diseases.
+    </p>
+
+    <p>
+      Healthy eating involves consuming a variety of foods such as fruits, vegetables, whole grains, lean proteins, and healthy fats. Avoiding excessive sugar, salt, and processed foods is also important for long-term health.
+    </p>
+
+    <p>
+      Hydration is another key part of nutrition. Drinking enough water daily helps regulate body temperature, improve digestion, and remove toxins from the body.
+    </p>
+
+    <button class="btn" onclick="dietTip()">Quick Diet Tip</button>
+  </div>
+
+  <!-- COMBINED IMPORTANCE -->
+  <div class="section">
+    <h2>Why Exercise and Diet Work Together</h2>
+    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438" alt="Healthy Lifestyle">
+
+    <p>
+      Exercise and diet are closely connected. While exercise helps burn calories and build strength, a good diet provides the fuel needed for these activities. Without proper nutrition, the body cannot perform efficiently during workouts or recover properly afterward.
+    </p>
+
+    <p>
+      Combining both leads to better results such as improved energy levels, weight management, stronger immunity, and overall wellbeing. A healthy lifestyle is not about temporary changes but about building sustainable habits.
+    </p>
+
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Wellbeing Hub</p>
+</footer>
+
+<script>
+  function exerciseTip() {
+    alert("Start small: even a 10-minute walk daily can improve your health significantly!");
+  }
+
+  function dietTip() {
+    alert("Add more fruits and vegetables to your meals and drink plenty of water daily!");
+  }
+</script>
+
+</body>
+</html>
